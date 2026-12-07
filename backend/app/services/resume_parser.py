@@ -1,7 +1,7 @@
 import re
 from typing import Any, Dict, List, Optional, Tuple
-import pymupdf as fitz  # PyMuPDF
 
+import pymupdf as fitz  # PyMuPDF
 
 PROGRAMMING_LANGUAGES = [
     "Python", "TypeScript", "JavaScript", "Java", "C++", "C#", "C", "Go", "Rust",

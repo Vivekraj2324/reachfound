@@ -1,4 +1,5 @@
 from typing import List, Tuple
+
 import dns.resolver
 from email_validator import EmailNotValidError, validate_email
 

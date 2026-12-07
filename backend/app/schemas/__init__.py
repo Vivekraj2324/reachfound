@@ -1,4 +1,27 @@
 from app.schemas.auth import TokenResponse, UserLogin, UserRegister, UserResponse
+from app.schemas.email import (
+    EmailDraftResponse,
+    EmailDraftSaveRequest,
+    EmailDraftUpdateRequest,
+    EmailGeneratedResult,
+    EmailGenerateRequest,
+    EmailVerificationRequest,
+    EmailVerificationResponse,
+    TestEmailSendRequest,
+    TestEmailSendResponse,
+    VerificationCostCalcRequest,
+    VerificationCostCalcResponse,
+)
+from app.schemas.matching import FounderMatchResponse, MatchDiscoverRequest, MatchListResponse
+from app.schemas.outreach import (
+    DashboardStatsResponse,
+    OutreachCreateRequest,
+    OutreachEventResponse,
+    OutreachSummaryMetrics,
+    OutreachUpdateRequest,
+    UserSettingsResponse,
+    UserSettingsUpdate,
+)
 from app.schemas.profile import (
     CandidateProfileResponse,
     CandidateProfileUpdate,
@@ -14,29 +37,6 @@ from app.schemas.startup import (
     StartupCreate,
     StartupResponse,
     StartupUpdate,
-)
-from app.schemas.matching import FounderMatchResponse, MatchDiscoverRequest, MatchListResponse
-from app.schemas.email import (
-    EmailDraftResponse,
-    EmailDraftSaveRequest,
-    EmailDraftUpdateRequest,
-    EmailGeneratedResult,
-    EmailGenerateRequest,
-    EmailVerificationRequest,
-    EmailVerificationResponse,
-    TestEmailSendRequest,
-    TestEmailSendResponse,
-    VerificationCostCalcRequest,
-    VerificationCostCalcResponse,
-)
-from app.schemas.outreach import (
-    DashboardStatsResponse,
-    OutreachCreateRequest,
-    OutreachEventResponse,
-    OutreachSummaryMetrics,
-    OutreachUpdateRequest,
-    UserSettingsResponse,
-    UserSettingsUpdate,
 )
 
 __all__ = [

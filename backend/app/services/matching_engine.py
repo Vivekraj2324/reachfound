@@ -1,5 +1,6 @@
 from dataclasses import dataclass
 from typing import Any, Dict, List, Optional, Sequence, Tuple
+
 import numpy as np
 from sklearn.decomposition import TruncatedSVD
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -8,7 +9,6 @@ from sqlalchemy.orm import Session, joinedload
 
 from app.core.config import get_settings
 from app.models.models import CandidateProfile, Founder, FounderMatch, Resume
-
 
 BASE_WEIGHTS: Dict[str, float] = {
     "skill": 0.35,
