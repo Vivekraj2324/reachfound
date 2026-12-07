@@ -1,7 +1,7 @@
-import React from "react";
 import { Navigate, Route, Routes } from "react-router-dom";
-import { AuthProvider, useAuth } from "@/context/AuthContext";
+import { AuthProvider } from "@/context/AuthContext";
 import { AppLayout } from "@/components/AppLayout";
+import { ProtectedRoute } from "@/features/auth/components/ProtectedRoute";
 import { LandingPage } from "@/pages/LandingPage";
 import { AuthPage } from "@/pages/AuthPage";
 import { OverviewPage } from "@/pages/OverviewPage";
@@ -12,21 +12,6 @@ import { StartupDatabasePage } from "@/pages/StartupDatabasePage";
 import { EmailStudioPage } from "@/pages/EmailStudioPage";
 import { OutreachTrackerPage } from "@/pages/OutreachTrackerPage";
 import { SettingsPage } from "@/pages/SettingsPage";
-
-function ProtectedRoute({ children }: { children: React.ReactNode }) {
-  const { user, loading } = useAuth();
-  if (loading) {
-    return (
-      <div className="flex min-h-screen items-center justify-center bg-slate-50 text-sm text-slate-500">
-        Loading ReachFound...
-      </div>
-    );
-  }
-  if (!user) {
-    return <Navigate to="/auth?mode=login" replace />;
-  }
-  return <>{children}</>;
-}
 
 export function App() {
   return (
