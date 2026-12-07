@@ -1,0 +1,10 @@
+name: Feature Request
+description: Suggest a product or architecture improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true

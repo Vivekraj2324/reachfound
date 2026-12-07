@@ -5,6 +5,7 @@ __pycache__/
 .venv/
 venv/
 .pytest_cache/
+.ruff_cache/
 *.egg-info/
 
 # Environment & secrets
@@ -16,12 +17,15 @@ venv/
 node_modules/
 frontend/dist/
 frontend/.vite/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
 
 # Database / local data
 .pgdata/
 *.db
 *.sqlite3
 
-# OS
+# Logs & OS
+*.log
 .DS_Store
-
